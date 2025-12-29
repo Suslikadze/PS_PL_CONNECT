@@ -1,0 +1,9 @@
+0.7
+2020.2
+Nov  8 2024
+22:36:57
+D:/LETI/RandD/FEA/PS_PL_CONNECT/PL_PS_spi.sim/sim_1/behav/xsim/glbl.v,1724786425,verilog,,,,glbl,,axi_vip_v1_1_19;xilinx_vip;zynq_ultra_ps_e_vip_v1_0_19,,,,,,
+D:/LETI/RandD/FEA/PS_PL_CONNECT/PL_PS_spi.srcs/LVDS_IO.vhd,1757324069,vhdl,D:/LETI/RandD/FEA/PS_PL_CONNECT/PL_PS_spi.srcs/simulation/tb_spi_master_with_bram.vhd,,,spi_lvds_receiver,,,,,,,,
+D:/LETI/RandD/FEA/PS_PL_CONNECT/PL_PS_spi.srcs/simulation/tb_spi_master_with_bram.vhd,1758873076,vhdl,,,,tb_spi_full,,,,,,,,
+D:/LETI/RandD/FEA/PS_PL_CONNECT/PL_PS_spi.srcs/spi_master.vhd,1751895913,vhdl,,,,spi_master,,,,,,,,
+D:/LETI/RandD/FEA/PS_PL_CONNECT/PL_PS_spi.srcs/spi_master_with_bram_writer.vhd,1758875724,vhdl,D:/LETI/RandD/FEA/PS_PL_CONNECT/PL_PS_spi.srcs/simulation/tb_spi_master_with_bram.vhd,,,spi_master_with_bram_writer,,,,,,,,

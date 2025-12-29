@@ -1,0 +1,51 @@
+{
+  "schema": "xilinx.com:schema:json_instance:1.0",
+  "ip_inst": {
+    "xci_name": "design_1_spi_lvds_receiver_0_0",
+    "cell_name": "spi_lvds_receiver_0",
+    "component_reference": "xilinx.com:module_ref:spi_lvds_receiver:1.0",
+    "ip_revision": "1",
+    "gen_directory": "../../../../../../PL_PS_spi.gen/sources_1/bd/design_1/ip/design_1_spi_lvds_receiver_0_0",
+    "parameters": {
+      "component_parameters": {
+        "Component_Name": [ { "value": "design_1_spi_lvds_receiver_0_0", "resolve_type": "user", "usage": "all" } ]
+      },
+      "project_parameters": {
+        "ARCHITECTURE": [ { "value": "zynquplus" } ],
+        "BASE_BOARD_PART": [ { "value": "" } ],
+        "BOARD_CONNECTIONS": [ { "value": "" } ],
+        "DEVICE": [ { "value": "xazu3eg" } ],
+        "PACKAGE": [ { "value": "sfvc784" } ],
+        "PREFHDL": [ { "value": "VERILOG" } ],
+        "SILICON_REVISION": [ { "value": "" } ],
+        "SIMULATOR_LANGUAGE": [ { "value": "MIXED" } ],
+        "SPEEDGRADE": [ { "value": "-1" } ],
+        "STATIC_POWER": [ { "value": "" } ],
+        "TEMPERATURE_GRADE": [ { "value": "I" } ]
+      },
+      "runtime_parameters": {
+        "IPCONTEXT": [ { "value": "IP_Integrator" } ],
+        "IPREVISION": [ { "value": "1" } ],
+        "MANAGED": [ { "value": "TRUE" } ],
+        "OUTPUTDIR": [ { "value": "../../../../../../PL_PS_spi.gen/sources_1/bd/design_1/ip/design_1_spi_lvds_receiver_0_0" } ],
+        "SELECTEDSIMMODEL": [ { "value": "" } ],
+        "SHAREDDIR": [ { "value": "../../ipshared" } ],
+        "SWVERSION": [ { "value": "2024.2" } ],
+        "SYNTHESISFLOW": [ { "value": "OOC_HIERARCHICAL" } ]
+      }
+    },
+    "boundary": {
+      "ports": {
+        "sclk_p": [ { "direction": "out" } ],
+        "sclk_n": [ { "direction": "out" } ],
+        "cs_p": [ { "direction": "out" } ],
+        "cs_n": [ { "direction": "out" } ],
+        "miso_p": [ { "direction": "in" } ],
+        "miso_n": [ { "direction": "in" } ],
+        "sclk": [ { "direction": "in" } ],
+        "cs": [ { "direction": "in" } ],
+        "miso": [ { "direction": "out" } ]
+      }
+    }
+  }
+}

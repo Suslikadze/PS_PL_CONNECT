@@ -1,0 +1,8 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../PL_PS_spi.srcs/LVDS_IO.vhd" \
+"../../../../PL_PS_spi.srcs/spi_master_with_bram_writer.vhd" \
+"../../../../PL_PS_spi.srcs/simulation/tb_spi_master_with_bram.vhd" \
+
+# Do not sort compile order
+nosort

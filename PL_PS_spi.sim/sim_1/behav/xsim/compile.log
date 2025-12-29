@@ -1,0 +1,4 @@
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/LETI/RandD/FEA/PS_PL_CONNECT/PL_PS_spi.srcs/spi_master_with_bram_writer.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'spi_master_with_bram_writer'
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/LETI/RandD/FEA/PS_PL_CONNECT/PL_PS_spi.srcs/simulation/tb_spi_master_with_bram.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_spi_full'

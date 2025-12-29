@@ -1,0 +1,4 @@
+domain_path: D:\LETI\RandD\FEA\PS_PL_CONNECT\PS_PL_CONNECT_platform\zynqmp_fsbl\zynqmp_fsbl_bsp
+app_src_dir: E:\Xilinx_24_2\Vitis\2024.2\data\embeddedsw\lib\sw_apps\zynqmp_fsbl
+template: zynqmp_fsbl
+lang: c
